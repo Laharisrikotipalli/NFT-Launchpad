@@ -1,0 +1,28 @@
+version: "3.8"
+
+services:
+  hardhat-node:
+    image: node:18
+    working_dir: /app
+    volumes:
+      - ./contracts:/app
+    command: npx hardhat node
+    ports:
+      - "8545:8545"
+    healthcheck:
+      test: ["CMD", "curl", "-X", "POST", "http://localhost:8545"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  frontend:
+    image: node:18
+    working_dir: /app
+    volumes:
+      - ./frontend:/app
+    command: npm run dev
+    ports:
+      - "3000:3000"
+    depends_on:
+      hardhat-node:
+        condition: service_healthy

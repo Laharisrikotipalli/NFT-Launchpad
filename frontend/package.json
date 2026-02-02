@@ -1,0 +1,22 @@
+{
+  "name": "nft-launchpad-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@rainbow-me/rainbowkit": "^2.2.10",
+    "@tanstack/react-query": "^5.90.20",
+    "@wagmi/connectors": "^6.2.0",
+    "ethers": "^6.16.0",
+    "next": "14.1.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "valtio": "^1.11.2",
+    "viem": "^2.12.0",
+    "wagmi": "^2.19.5"
+  }
+}

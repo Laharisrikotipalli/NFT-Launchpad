@@ -1,0 +1,11 @@
+{
+  "name": "My First NFT",
+  "description": "Single NFT created using Pinata + Hardhat",
+  "image": "ipfs://QmPmamp75nBFGj2rrimReNgC6hsEdXtFDhGMQqjmpsxpkH/images/1.png",
+  "attributes": [
+    {
+      "trait_type": "Edition",
+      "value": "1 of 1"
+    }
+  ]
+}
